@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="275" viewBox="0 0 1000 275" role="img">
+  <title>argv-guard. Проверяет аргументы системных команд в MCP-серверах и сравнивает код до и после исправления.</title>
+  <rect x="1" y="1" width="998" height="253" rx="14" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+  <g font-family="ui-monospace, monospace">
+    <text x="40" y="78" font-size="48" font-weight="bold" fill="#1f2328">argv-guard</text>
+    <g font-size="22" fill="#59636e">
+      <text x="40" y="128">Проверяет, как MCP-серверы передают аргументы системным командам.</text>
+      <text x="40" y="162">Сравнивает код до и после исправления.</text>
+    </g>
+    <text x="40" y="215" font-size="18" font-weight="bold" fill="#007a61">AI Security / Python / TypeScript / CWE-88</text>
+  </g>
+</svg>
